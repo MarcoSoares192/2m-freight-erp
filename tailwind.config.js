@@ -1,9 +1,12 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: ["./index.html", "./src/**/*.{js,jsx}"],
+  content: ["./index.html", "./src/**/*.{js,jsx,ts,tsx}", "./prototipo.html"],
   theme: {
     extend: {
       colors: {
+        // Cores extraídas do logo da 2M (usadas pelo protótipo)
+        marinho: { DEFAULT: "#042346", claro: "#0d3563", texto: "#10243d", suave: "#54657a" },
+        ouro: { DEFAULT: "#d19321", claro: "#fbf3e2", escuro: "#8a5c0b" },
         navy: {
           50: "#eef2f7",
           100: "#d6e0ec",

@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body { @apply bg-[#f6f7f9] font-body text-marinho-texto antialiased; color-scheme: light; font-size: 14px; }
+  button, a, input, select, textarea { @apply outline-none focus-visible:ring-2 focus-visible:ring-ouro focus-visible:ring-offset-1; }
+  * { min-width: 0; }
+}
+@layer components {
+  .card { @apply rounded-xl border border-slate-200 bg-white; }
+  .btn { @apply inline-flex min-h-[40px] shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg px-3.5 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-45; }
+  .btn-main { @apply bg-marinho text-white hover:bg-marinho-claro; }
+  .btn-gold { @apply bg-ouro text-marinho hover:bg-[#dda43c]; }
+  .btn-line { @apply border border-slate-300 bg-white text-marinho-texto hover:bg-slate-50; }
+  .btn-text { @apply text-marinho-claro hover:bg-slate-100; }
+  .btn-sm { @apply min-h-[34px] px-2.5 text-[13px]; }
+  .icon-btn { @apply inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-marinho-suave hover:bg-slate-100 hover:text-marinho disabled:opacity-30; }
+  .field { @apply h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-base text-marinho-texto placeholder:text-slate-400 disabled:bg-slate-50 disabled:text-slate-600 sm:text-sm; }
+  .label { @apply mb-1 block text-[13px] font-medium text-marinho-suave; }
+  .tbl { @apply w-full border-collapse text-left text-sm; }
+  .tbl th { @apply whitespace-nowrap border-b border-slate-200 px-3 py-2.5 text-[13px] font-medium text-marinho-suave; }
+  .tbl td { @apply border-b border-slate-100 px-3 py-2.5 align-middle; }
+  .tbl tbody tr:hover td { @apply bg-slate-50; }
+  .tbl tfoot td { @apply border-b-0 border-t border-slate-200 bg-slate-50 font-medium; }
+  .tbl .fix { @apply sticky right-0 bg-white; }
+  .num { @apply text-right tabular-nums; }
+  .link { @apply font-medium text-marinho-claro underline-offset-2 hover:underline; }
+  .h2 { @apply text-base font-semibold text-marinho; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

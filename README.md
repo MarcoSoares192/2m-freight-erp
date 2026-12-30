@@ -7,6 +7,17 @@ Stack: React + Vite + Tailwind CSS + Supabase (banco + autenticacao + storage), 
 
 ---
 
+## Prototipo do novo ERP (dados ficticios)
+
+Fica em src/prototipo e nao usa o Supabase. O sistema atual (index.html) continua igual.
+
+    npm run prototipo          abre em modo de desenvolvimento
+    npm run build:prototipo    gera um unico HTML em dist-prototipo
+    npm test                   regras de negocio (Vitest)
+    npm run typecheck          TypeScript estrito
+
+---
+
 ## 1. Subir o codigo para o GitHub
 
 No repositorio vazio que voce ja criou (2m-freight-erp):
